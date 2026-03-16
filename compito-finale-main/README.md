@@ -1,0 +1,45 @@
+# Landing page Yamaha
+
+Sviluppa una landing page per Yamaha utilizzando HTML, CSS. La pagina deve essere responsive.
+Puoi utilizzare Tailwind, Bootstrap o Daisyui per lo stile, l'importante è che la pagina sia fedele all'originale ([vedi link](https://www.yamaha-motor.eu/it/it/home/)).
+Troverai alcune immagini nella cartella `assets` che puoi utilizzare.
+Per le icone puoi utilizzare [Fontawesome](https://fontawesome.com/search?o=r) o [Heroicons](https://heroicons.com/) o similari.
+
+Esempio:
+
+```html
+<img src="/logo.svg" alt="Yamaha" />
+```
+## Mockup di riferimento
+
+### Desktop
+
+![Esempio di landing page Yamaha](./docs/mockup-desktop.png)
+
+### Mobile
+
+![Esempio di landing page Yamaha mobile](./docs/mockup-mobile.png)
+
+## Transizioni
+
+Presta attenzione alle transizioni, devono essere fluide e piacevoli.
+
+### Pulsanti
+
+Tutti i pulsanti hanno questo effetto al passaggio del mouse:
+
+https://github.com/user-attachments/assets/206423a2-1aa9-4eb5-8cbf-cc7b85d26a9f
+
+
+### Pulsanti a comparsa
+
+
+https://github.com/user-attachments/assets/9f5cdad1-13d8-44d7-983a-19d646ca37a0
+
+
+## Note finali
+
+- Assicurati che i link siano sottolineati al passaggio del mouse.
+- La pagina deve essere completamente responsive e adattarsi completamente a diverse dimensioni di schermo.
+- Ignora la parte in basso del footer:
+  ![alt text](docs/footer.png)
